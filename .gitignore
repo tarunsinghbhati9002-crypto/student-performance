@@ -2,7 +2,5 @@
 __pycache__/
 *.py[cod]
 .DS_Store
-models/*.joblib
-reports/prediction_log.csv
 mlruns/*
 !mlruns/.gitkeep
